@@ -1,0 +1,10 @@
+Initialize 
+git init 
+set up
+git config user.name"Axelle Mondoyo"
+git config user.email axellemondoyo2@gmail.com
+git config color.ui auto
+
+git status
+git add filename
+git add .
